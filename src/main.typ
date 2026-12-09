@@ -1,3 +1,7 @@
-= Document Title
+= Title
 
-Start writing here.
+Start writing here. @Knuth1984
+
+
+
+#bibliography("bibliography.bib")
