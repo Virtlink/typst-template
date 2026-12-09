@@ -2,6 +2,7 @@
   "tinymist.lint.enabled": true,
   "tinymist.lint.when": "onSave",
   "tinymist.exportPdf": "onSave",
+  "tinymist.rootPath": "${workspaceFolder}",
   "tinymist.outputPath": "$root/dist/main",
   "tinymist.typstExtraArgs": ["src/main.typ"],
   "[typst]": {
